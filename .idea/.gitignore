@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+venv.bak/
+env.bak/
+pythonenv*
+
+# Django
+*.log
+local_settings.py
+media/
+staticfiles/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# PyCharm specific
+/out/
+.idea_modules/
+atlassian-ide-plugin.xml
