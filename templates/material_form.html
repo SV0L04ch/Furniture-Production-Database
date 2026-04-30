@@ -1,0 +1,15 @@
+{% extends 'base.html' %}
+
+{% block title %}
+    {% if object %}Редактировать материал{% else %}Добавить материал{% endif %}
+{% endblock %}
+
+{% block content %}
+<h1>{% if object %}Редактировать{% else %}Добавить{% endif %} материал</h1>
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit" class="btn btn-success">Сохранить</button>
+    <a href="{% url 'material_list' %}" class="btn btn-secondary">Отмена</a>
+</form>
+{% endblock %}

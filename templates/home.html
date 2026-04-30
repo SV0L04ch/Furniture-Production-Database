@@ -1,0 +1,65 @@
+{% extends 'base.html' %}
+
+{% block title %}Главная - Управление производством мебели{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <h1 class="mb-4">Система управления производством мебели</h1>
+    <div class="row">
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Комплектующие</h5>
+                    <p class="card-text">Управление справочником комплектующих (фурнитура, детали).</p>
+                    <a href="{% url 'accessory_list' %}" class="btn btn-primary mt-auto">Перейти</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Материалы</h5>
+                    <p class="card-text">Управление материалами (ДСП, фанера, кромка и т.д.).</p>
+                    <a href="{% url 'material_list' %}" class="btn btn-primary mt-auto">Перейти</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Технологические операции</h5>
+                    <p class="card-text">Справочник операций с нормативами времени и стоимости.</p>
+                    <a href="{% url 'operationref_list' %}" class="btn btn-primary mt-auto">Перейти</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Продукты</h5>
+                    <p class="card-text">Список готовых изделий и их состав.</p>
+                    <a href="{% url 'product_list' %}" class="btn btn-primary mt-auto">Перейти</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Продукты для продажи</h5>
+                    <p class="card-text">Товары с фиксированными ценами.</p>
+                    <a href="{% url 'productforsale_list' %}" class="btn btn-primary mt-auto">Перейти</a>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 mb-3">
+            <div class="card h-100">
+                <div class="card-body">
+                    <h5 class="card-title">Технологические процессы</h5>
+                    <p class="card-text">Привязка материалов и операций к комплектующим.</p>
+                    <a href="{% url 'technicalprocess_list' %}" class="btn btn-primary mt-auto">Перейти</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

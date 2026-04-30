@@ -1,0 +1,29 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h1>Техпроцесс для комплектующего "{{ tech_process.accessory.name }}"</h1>
+
+<h2>Используемые материалы</h2>
+<ul>
+    {% for mat in ProcessMaterial %}
+        <li>{{ mat.material.name }} – {{ mat.material_count }} ед.</li>
+    {% empty %}
+        <li>Нет материалов</li>
+    {% endfor %}
+</ul>
+
+<h2>Технологические операции</h2>
+<ul>
+    {% for op in ProcessOperation %}
+        <li>
+            Операция №{{ op.operation.operation_number }}:
+            стоимость часа = {{ op.operation.hour_cost }} руб.,
+            норма времени = {{ op.operation.hour_count }} ч.
+        </li>
+    {% empty %}
+        <li>Нет операций</li>
+    {% endfor %}
+</ul>
+
+<a href="{% url 'technicalprocess_list' %}" class="btn btn-secondary">Назад к списку</a>
+{% endblock %}

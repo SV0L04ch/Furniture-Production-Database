@@ -1,0 +1,13 @@
+{% extends 'base.html' %}
+
+{% block title %}Удаление техпроцесса{% endblock %}
+
+{% block content %}
+<h1>Удалить техпроцесс №{{ object.process_number }}?</h1>
+<p>Комплектующее: {{ object.component_code.name }}</p>
+<form method="post">
+    {% csrf_token %}
+    <button type="submit" class="btn btn-danger">Удалить</button>
+    <a href="{% url 'technicalprocess_list' %}" class="btn btn-secondary">Отмена</a>
+</form>
+{% endblock %}

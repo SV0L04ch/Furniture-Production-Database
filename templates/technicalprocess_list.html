@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% load render_table from django_tables2 %}
+
+{% block title %}Технологические процессы{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <h1>Технологические процессы</h1>
+    <form method="get" class="form-inline mb-3">
+        {{ filter.form.as_p }}
+        <button type="submit" class="btn btn-primary">Фильтровать</button>
+    </form>
+    <div class="mb-3">
+        <a href="{% url 'technicalprocess_create' %}" class="btn btn-primary">Добавить техпроцесс</a>
+    </div>
+    {% render_table table %}
+</div>
+{% endblock %}

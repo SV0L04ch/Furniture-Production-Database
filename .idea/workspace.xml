@@ -1,7 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="2b7560f4-ed95-4771-9af6-368ccdc17dcc" name="Changes" comment="" />
+    <list default="true" id="2b7560f4-ed95-4771-9af6-368ccdc17dcc" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/controllers/AccessoriesController.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/controllers/HomeController.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/controllers/MaterialsController.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/controllers/OperationRefController.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/controllers/ProductController.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/controllers/ProductForSaleController.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/controllers/TechnicalProcessController.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/furniture_manufacturing/admin.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/Accessory.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/Material.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/OperationRef.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/ProcessMaterial.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/ProcessOperation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/Product.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/ProductComponent.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/ProductForSale.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/models/TechnicalProcess.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/accessory_confirm_delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/accessory_form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/accessory_list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/base.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/home.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/material_confirm_delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/material_form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/material_list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/operationref_confirm_delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/operationref_form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/operationref_list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/product_confirm_delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/product_form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/productforsale_confirm_delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/productforsale_form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/productforsale_list.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/technicalprocess_confirm_delete.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/technicalprocess_detail.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/technicalprocess_form.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/templates/technicalprocess_list.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/catalog/admin.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/catalog/apps.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/catalog/migrations/0001_initial.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/catalog/migrations/0002_alter_accessory_options_alter_material_options_and_more.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/catalog/models.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/catalog/tests.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/catalog/views.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/furniture_manufacturing/asgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/furniture_manufacturing/asgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/furniture_manufacturing/settings.py" beforeDir="false" afterPath="$PROJECT_DIR$/furniture_manufacturing/settings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/furniture_manufacturing/urls.py" beforeDir="false" afterPath="$PROJECT_DIR$/furniture_manufacturing/urls.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/furniture_manufacturing/wsgi.py" beforeDir="false" afterPath="$PROJECT_DIR$/furniture_manufacturing/wsgi.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/catalog/filters.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/admin.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/apps.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/migrations/0001_initial.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/migrations/__init__.py" beforeDir="false" afterPath="$PROJECT_DIR$/catalog/tables.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/models.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/tests.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/urls.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/production/views.py" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/production/base.html" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/production/product_detail.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/product_detail.html" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/templates/production/product_list.html" beforeDir="false" afterPath="$PROJECT_DIR$/templates/product_list.html" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -15,6 +77,21 @@
       </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;SV0L04ch&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/SV0L04ch/Furniture-Production-Database&quot;,
+    &quot;accountId&quot;: &quot;1fd9faaf-8bde-4585-8c2c-6cc21b63abe9&quot;
+  }
+}</component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 7
 }</component>
@@ -23,22 +100,36 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;DefaultHtmlFileTemplate&quot;: &quot;HTML File&quot;,
-    &quot;Django Server.furniture_manufacturing.executor&quot;: &quot;Run&quot;,
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.OpenDjangoStructureViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.pycharm.django.structure.promotion.once.per.project&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
-    &quot;ai.playground.ignore.import.keys.banner.in.settings&quot;: &quot;true&quot;,
-    &quot;ignore.virus.scanning.warn.message&quot;: &quot;true&quot;,
-    &quot;last_opened_file_path&quot;: &quot;C:/Users/Kirill/Desktop/furniture_manufacturing/furniture_manufacturing&quot;,
-    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "DefaultHtmlFileTemplate": "HTML File",
+    "Django Server.furniture_manufacturing.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.0002_auto_20260408_1400.executor": "Run",
+    "Python.AccessoriesController.executor": "Run",
+    "Python.manage.executor": "Run",
+    "Python.models.executor": "Run",
+    "RunOnceActivity.OpenDjangoStructureViewOnStart": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "RunOnceActivity.pycharm.django.structure.promotion.once.per.project": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "ai.playground.ignore.import.keys.banner.in.settings": "true",
+    "git-widget-placeholder": "master",
+    "ignore.virus.scanning.warn.message": "true",
+    "last_opened_file_path": "C:/Users/Kirill/Desktop/furniture_manufacturing/furniture_manufacturing",
+    "vue.rearranger.settings.migration": "true"
   }
-}</component>
+}]]></component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Kirill\Desktop\furniture_manufacturing\furniture_manufacturing\furniture_manufacturing" />
+      <recent name="C:\Users\Kirill\Desktop\furniture_manufacturing\furniture_manufacturing\models" />
+      <recent name="C:\Users\Kirill\Desktop\furniture_manufacturing\furniture_manufacturing\templates" />
+      <recent name="C:\Users\Kirill\Desktop\furniture_manufacturing\furniture_manufacturing" />
+    </key>
+  </component>
   <component name="RunManager">
     <configuration name="furniture_manufacturing" type="Python.DjangoServer" factoryName="Django server">
       <module name="furniture_manufacturing" />
@@ -70,7 +161,6 @@
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
-        <option value="bundled-js-predefined-d6986cc7102b-9b0f141eb926-JavaScript-PY-253.31033.139" />
         <option value="bundled-python-sdk-2653e85de345-6d6dccd035ac-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-253.31033.139" />
       </set>
     </attachedChunks>
@@ -84,11 +174,26 @@
       <updated>1772520800071</updated>
       <workItem from="1772520801322" duration="2440000" />
       <workItem from="1772532442942" duration="1716000" />
-      <workItem from="1772612995413" duration="2383000" />
+      <workItem from="1772612995413" duration="3602000" />
+      <workItem from="1772635623987" duration="218000" />
+      <workItem from="1773742001095" duration="660000" />
+      <workItem from="1774081592055" duration="205000" />
+      <workItem from="1775639350674" duration="12000" />
     </task>
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
   </component>
 </project>

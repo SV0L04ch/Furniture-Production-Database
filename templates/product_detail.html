@@ -1,0 +1,31 @@
+{% extends 'base.html' %}
+
+{% block title %}Состав продукта: {{ product.name }}{% endblock %}
+
+{% block content %}
+<div class="container mt-4">
+    <h1>{{ product.name }}</h1>
+    <h2>Состав (комплектующие):</h2>
+    {% if product.productcomponent_set.all %}
+        <table class="table table-bordered">
+            <thead>
+                <tr>
+                    <th>Комплектующее</th>
+                    <th>Количество</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for comp in product.productcomponent_set.all %}
+                    <tr>
+                        <td>{{ comp.accessory.name }}</td>
+                        <td>{{ comp.count }} шт.</td>
+                    </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    {% else %}
+        <p>Состав не определён. Добавьте комплектующие через форму.</p>
+    {% endif %}
+    <a href="{% url 'product_list' %}" class="btn btn-secondary">Назад к списку</a>
+</div>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% load django_tables2 %}
+
+{% block title %}Материалы{% endblock %}
+
+{% block content %}
+<h1>Материалы</h1>
+<a href="{% url 'material_create' %}" class="btn btn-primary mb-3">Добавить материал</a>
+
+{% render_table table %}
+{% endblock %}

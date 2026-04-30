@@ -1,0 +1,11 @@
+{% extends 'base.html' %}
+{% load django_tables2 %}
+
+{% block title %}Комплектующие{% endblock %}
+
+{% block content %}
+<h1>Комплектующие</h1>
+<a href="{% url 'accessory_create' %}" class="btn btn-primary mb-3">Добавить комплектующее</a>
+
+{% render_table table %}
+{% endblock %}
